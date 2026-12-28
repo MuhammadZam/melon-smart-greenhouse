@@ -27,7 +27,7 @@
         @include('layouts.partials.navbar')
 
         <!-- Main Body Content -->
-        <main id="main-content" tabindex="-1" class="flex-1 p-4 sm:p-6 lg:p-8 space-y-6 max-w-7xl w-full mx-auto">
+        <main id="main-content" tabindex="-1" class="flex-1 p-4 sm:p-6 lg:p-7 xl:px-9 space-y-5 max-w-screen-2xl w-full mx-auto">
             <!-- Flash Message: Success -->
             @if (session('success'))
                 <div role="status" class="p-4 rounded-[2px] bg-accent-soft border border-line flex items-center gap-3 text-accent text-sm">
@@ -53,7 +53,7 @@
 
         <!-- Footer -->
         <footer class="border-t border-line py-4 px-6 text-center text-xs text-muted">
-            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+            <div class="max-w-screen-2xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
                 <span>Sistem Web Monitoring Tanaman Melon &copy; {{ date('Y') }}</span>
                 <span class="text-muted">Pemantauan greenhouse</span>
             </div>

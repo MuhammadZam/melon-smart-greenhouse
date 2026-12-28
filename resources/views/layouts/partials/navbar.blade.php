@@ -1,8 +1,8 @@
-<header class="sticky top-0 z-30 h-16 bg-canvas border-b border-line">
-    <div class="h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+<header class="sticky top-3 z-30 mx-3 mt-3 min-h-[4.5rem] rounded-lg border border-line bg-canvas shadow-sm lg:mx-5 lg:mt-4">
+    <div class="min-h-[4.5rem] px-5 sm:px-7 lg:px-10 flex items-center justify-between gap-4">
 
         <!-- Sisi Kiri: Hamburger Mobile & Nama Aplikasi -->
-        <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <div class="flex items-center gap-3 sm:gap-4 min-w-0">
             <!-- Mobile Menu Toggle Button -->
             <button
                 type="button"
@@ -32,7 +32,7 @@
         </div>
 
         <!-- Sisi Kanan: Profile & Logout -->
-        <div class="flex items-center gap-1 sm:gap-4 shrink-0">
+        <div class="flex items-center gap-2 sm:gap-4 shrink-0">
             <!-- Notification Bell with Lightweight Polling (Phase 12) -->
             <div
                 x-data="{

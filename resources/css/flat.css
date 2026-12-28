@@ -55,10 +55,10 @@
     .overflow-x-auto:focus-visible { outline-offset: -2px; }
     main canvas { max-width: 100%; }
     .ui-page-title { font-size: clamp(24px, 2vw, 28px); font-weight: 600; letter-spacing: -.025em; }
-    .ui-section { padding-block: 24px; border-top: 1px solid var(--color-line); }
+    .ui-section { padding-block: 20px; border-top: 1px solid var(--color-line); }
     .ui-section h3 { font-size: 18px; font-weight: 600; }
     .ui-section h4 { font-size: 16px; font-weight: 500; }
-    .ui-page-header { padding-block: 8px 24px; border-bottom: 1px solid var(--color-line); }
+    .ui-page-header { padding-block: 8px 20px; border-bottom: 1px solid var(--color-line); }
     .ui-sensor-grid > div { background: var(--color-canvas); border: 1px solid var(--color-line); border-radius: 2px; }
     .ui-sensor-grid :is(svg, .text-accent, .text-warning, .text-danger) { color: var(--color-muted); }
     .ui-sensor-grid .text-2xl { color: var(--color-ink); font-size: 28px; font-weight: 600; }
@@ -93,4 +93,11 @@
     .hover\:bg-accent:hover { background-color: var(--color-accent-hover); color: white; }
     .hover\:bg-danger:hover { background-color: #912018; color: white; }
     .ui-button-primary.text-current { color: white; }
+    .ui-switch { min-width: 60px; min-height: 36px; padding: 4px; appearance: none; }
+    main nav[role="navigation"] a { background-color: var(--color-canvas); border-color: var(--color-line); color: var(--color-ink); }
+    main nav[role="navigation"] .dark\:bg-gray-800 { background-color: var(--color-canvas); }
+    main nav[role="navigation"] .dark\:border-gray-600 { border-color: var(--color-line); }
+    main nav[role="navigation"] :is(.dark\:text-gray-300, .dark\:text-gray-400, .dark\:text-gray-600) { color: var(--color-muted); }
+    main nav[role="navigation"] [aria-current="page"] > span { background-color: var(--color-accent-soft); border-color: var(--color-line); color: var(--color-accent); font-weight: 600; }
+    main nav[role="navigation"] [aria-disabled="true"] > span { background-color: var(--color-surface); color: var(--color-muted); }
 }
